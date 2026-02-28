@@ -1,0 +1,20 @@
+{
+  "name": "nanobanana",
+  "version": "1.0.11",
+  "description": "Gemini CLI extension for Nano Banana models - generate and manipulate images with text prompts",
+  "mcpServers": {
+    "nanobanana": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/mcp-server/dist/index.js"
+      ],
+      "env": {
+        "GOOGLE_API_KEY": "AIzaSyAE7tQFe57f6rGG-uzAMuJik87GOXDEb9Y",
+        "GEMINI_API_KEY": "AIzaSyAE7tQFe57f6rGG-uzAMuJik87GOXDEb9Y",
+        "NANOBANANA_GOOGLE_API_KEY": "AIzaSyAE7tQFe57f6rGG-uzAMuJik87GOXDEb9Y",
+        "NANOBANANA_GEMINI_API_KEY": "AIzaSyAE7tQFe57f6rGG-uzAMuJik87GOXDEb9Y"
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
